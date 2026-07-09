@@ -21,7 +21,14 @@ header{
     border-radius: 3px;
     border: 0cm;
     cursor: pointer;
-}   
+
+    transition: background-color 0.3s ease, transform 0.3s ease ;
+}
+.common-btn:hover{
+    background-color: rgb(11, 11, 11);
+    transform: scale(1.5);
+    
+ }   
 .outline-btn{
     background-color: #FFF8F3;
     padding: 10px 10px;
@@ -31,7 +38,13 @@ header{
     border-radius: 3px;
     border: 1px solid #FD6E0A;
     cursor: pointer;
+
+    transition: background-color 1.3s ease;
 }   
+.outline-btn:hover{
+    background-color: #FD6E0A;
+    color: rgb(88, 63, 36);
+}
 /* container */
 .container{
     max-width: 1200px;
@@ -179,9 +192,83 @@ ul li a{
     margin: 20px 0;
 }
 .skill p{
-    font-size: 16;
+    font-size: 16px;
     color:rgba(69,68,68,.919);
     font-weight: 400;
     padding: 0 10px;
 }
 /* what i do end */
+
+/* resume start */
+.resume-parent{
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 30px;
+     
+}
+ .resume-parent h2{
+    font-size: 35px;
+    font-weight: bold;
+    color: black;
+ }
+.wrapper{
+    display: flex;
+    gap: 70px;
+    margin-top: 40px;
+    padding-top: 25px;
+    text-align: left;
+    justify-content: space-between;
+   
+}
+
+
+.wrapper h3{
+    padding: 25px 0;
+    color:rgba(69,68,68,.919);
+    font-size: 30px;
+    font-weight: bold;
+}
+.wrapper h4{
+    padding: 5px 0px 5px;
+    color:rgba(69,68,68,.919);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.wrapper .resume-1st-article{
+    font-size: 20px;
+    font-weight: 600;
+    color:rgba(69,68,68,.919);
+    padding: 5px 0px 20px;
+}
+.wrapper .resume-2nd-article{
+    font-size: 16px;
+    font-weight: 400;
+    color:rgba(69,68,68,.919);
+    padding: 5px 0px 20px;
+}
+.resume-item{
+    padding: 30px 0;
+    border-bottom: 1px solid rgba(229, 223, 223, 0.919) ;
+}
+.resume-item:last-child{
+    border-bottom: none;
+}
+ .resume-column{
+    flex: 1;
+    max-width: 500px;
+ }
+
+.resume-parent button{
+    background-color: #FD6E0A;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 40px;
+ } 
+
+ 
+/* resume end */
